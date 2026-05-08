@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "processName": "chrome.exe",
+      "priorityClass": "BelowNormal",
+      "affinityMask": "0x0F",
+      "enabled": false
+    },
+    {
+      "processName": "msedge.exe",
+      "priorityClass": "BelowNormal",
+      "affinityMask": "0x0F",
+      "enabled": false
+    },
+    {
+      "processName": "notepad.exe",
+      "priorityClass": "High",
+      "affinityMask": "0xFFE",
+      "enabled": true
+    }
+  ],
+  "enableStartupSweep": true
+}
